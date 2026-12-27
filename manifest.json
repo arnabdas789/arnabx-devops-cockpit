@@ -1,9 +1,8 @@
 {
-  "name": "ArnabX DevOps Cockpit",
-  "short_name": "DevOps Cockpit",
-  "description": "Git Command Rescue Builder, Linux CHMOD & HTTP Status Debugger",
-  "start_url": "./",
+  "name": "Devops Cockpit",
+  "short_name": "Devops Cockpit",
+  "start_url": ".",
   "display": "standalone",
-  "background_color": "#050811",
+  "background_color": "#0f172a",
   "theme_color": "#38bdf8"
 }
